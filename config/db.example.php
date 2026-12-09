@@ -13,7 +13,7 @@ $password = "";
 try {
 
     $pdo = new PDO(
-        "mysql:host=$host;dbname=$dbname;charset=utf8mb4",
+        "mysql:host=127.0.0.1;port=3308;dbname=$dbname;charset=utf8mb4",
         $username,
         $password
     );
