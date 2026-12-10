@@ -319,7 +319,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                         type="text"
                         name="username"
                         class="form-control"
-                        placeholder="Enter username"
+                        placeholder="Email or username"
                         autocomplete="username"
                         required
                         autofocus
