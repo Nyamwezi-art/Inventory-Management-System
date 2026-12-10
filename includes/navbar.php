@@ -1,4 +1,3 @@
-```php
 <?php
 
 // =====================================================
@@ -282,7 +281,7 @@ try {
 
                     <a
                         class="dropdown-item text-danger"
-                        href="/inventory_system/logout.php"
+                        href="/inventory_system/auth/logout.php"
                         onclick="return confirm('Are you sure you want to logout?');"
                     >
 
@@ -304,4 +303,4 @@ try {
     </div>
 
 </nav>
-```
+

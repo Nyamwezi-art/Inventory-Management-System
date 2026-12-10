@@ -1,4 +1,3 @@
-```php
 <?php
 
 require_once __DIR__ . '/../config/db.php';
@@ -877,4 +876,3 @@ calculatePurchase();
 require_once __DIR__ . '/../includes/footer.php';
 
 ?>
-```

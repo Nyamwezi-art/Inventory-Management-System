@@ -1,4 +1,3 @@
-```php
 <?php
 
 $currentPage = basename($_SERVER['PHP_SELF']);
@@ -241,4 +240,3 @@ $currentPage = basename($_SERVER['PHP_SELF']);
     </div>
 
 </aside>
-```

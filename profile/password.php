@@ -1,4 +1,3 @@
-```php
 <?php
 
 require_once __DIR__ . '/../config/db.php';
@@ -525,4 +524,3 @@ function togglePassword(id, button) {
 
 
 <?php require_once __DIR__ . '/../includes/footer.php'; ?>
-```

@@ -1,4 +1,3 @@
-```php
 <?php
 
 require_once __DIR__ . '/../config/db.php';
@@ -935,4 +934,3 @@ saleSelect.addEventListener('change', function () {
 require_once __DIR__ . '/../includes/footer.php';
 
 ?>
-```
