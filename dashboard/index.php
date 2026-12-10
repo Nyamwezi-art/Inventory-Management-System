@@ -1,4 +1,3 @@
-```php
 <?php
 
 require_once __DIR__ . '/../config/db.php';
@@ -163,7 +162,7 @@ try {
                 c.customer_name,
                 'Walk-in Customer'
             ) AS customer_name
-        FROM sales 
+        FROM sales s
         LEFT JOIN customers c
             ON s.customer_id = c.id
         WHERE s.status = 'Completed'
@@ -1095,4 +1094,3 @@ require_once __DIR__ . '/../includes/navbar.php';
 
 
 <?php require_once __DIR__ . '/../includes/footer.php'; ?>
-```
