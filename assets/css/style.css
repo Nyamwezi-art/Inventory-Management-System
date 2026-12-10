@@ -10,13 +10,13 @@
 
 :root {
 
-    --primary: #0d6efd;
-    --dark: #1e293b;
+    --primary: #7c3aed;
+    --dark: #211b35;
 
     --sidebar-width: 260px;
     --navbar-height: 70px;
 
-    --background: #f5f7fb;
+    --background: #f7f5fb;
 
 }
 
@@ -687,3 +687,15 @@ a {
 @media(max-width:576px){.content-area{padding:14px}.stat-card .card-body{padding:15px}.stat-card-icon{width:36px;height:36px;border-radius:10px}.content-area .row.g-4{--bs-gutter-x:.75rem;--bs-gutter-y:.75rem}}
 /* Refined inventory workspace navigation */
 .sidebar{position:relative;isolation:isolate;background:radial-gradient(ellipse at 10% 0%,#304e69 0%,transparent 44%),linear-gradient(180deg,#172838,#101b27)!important;border-right:1px solid rgba(177,209,232,.13);box-shadow:14px 0 38px rgba(19,41,60,.12)}.sidebar:after{content:"INVENTORY OPERATIONS";display:block;margin:1.1rem .8rem 0;padding-top:.9rem;border-top:1px solid rgba(255,255,255,.12);color:#91aabe;font-size:.58rem;font-weight:800;letter-spacing:.17em}.sidebar-brand{padding:1rem .75rem 1.3rem!important}.brand-icon{display:grid;place-items:center;width:44px;height:44px;border:1px solid rgba(170,220,255,.22);border-radius:15px;background:linear-gradient(145deg,#2d7892,#234b75)!important;box-shadow:0 8px 22px rgba(33,122,153,.3);color:#fff!important}.brand-title{color:#f5f9fc!important;letter-spacing:-.03em}.sidebar-brand small{color:#9bb2c2!important;letter-spacing:.04em}.sidebar-user{margin:.2rem .4rem 1.05rem!important;padding:.8rem!important;border:1px solid rgba(187,218,237,.12)!important;border-radius:14px!important;background:linear-gradient(125deg,rgba(66,131,157,.19),rgba(255,255,255,.035))!important;box-shadow:inset 0 1px rgba(255,255,255,.05)}.user-avatar{width:38px!important;height:38px!important;border:1px solid rgba(173,221,151,.35);background:linear-gradient(145deg,#b1e486,#62a683)!important;color:#122a2d!important;font-weight:800;box-shadow:0 4px 14px rgba(96,174,135,.2)}.user-info strong{color:#f3f8fa!important}.user-info small{color:#9bb3c0!important}.sidebar-nav{padding:.1rem .35rem}.nav-section-title{margin:1rem .8rem .4rem!important;color:#8da6b5!important;font-size:.58rem!important;font-weight:800!important;letter-spacing:.16em!important}.nav-link-custom{position:relative;display:flex!important;align-items:center;gap:.7rem;margin:.18rem 0;padding:.7rem .75rem!important;border:1px solid transparent;border-radius:11px!important;color:#b8c8d1!important;font-weight:550;transition:all .2s ease}.nav-link-custom i{display:grid;place-items:center;width:29px;height:29px;border-radius:9px;background:rgba(146,190,207,.09);color:#a8cfdb;transition:all .2s ease}.nav-link-custom:hover{transform:translateX(3px);border-color:rgba(139,197,216,.17);background:rgba(255,255,255,.055)!important;color:#fff!important}.nav-link-custom.active{border-color:rgba(172,227,138,.2);background:linear-gradient(100deg,rgba(172,227,138,.16),rgba(172,227,138,.04))!important;color:#f7ffe9!important;box-shadow:inset 3px 0 #b4e87d,0 8px 18px rgba(0,0,0,.12)}.nav-link-custom.active i{background:#b4e87d;color:#17312d}
+
+/* Ezra's inventory system uses a violet identity distinct from the KCA blue logistics project. */
+:root{--primary:#7c3aed;--dark:#211b35;--background:#f7f5fb}
+body{background:#f7f5fb;color:#27243a}
+.top-navbar{background:rgba(255,255,255,.96);border-bottom:1px solid #e9e3f3;box-shadow:0 8px 24px rgba(46,31,74,.055)}
+.sidebar{background:radial-gradient(ellipse at 8% 0%,#503682 0%,transparent 46%),linear-gradient(180deg,#211b35,#171426)!important;border-right:1px solid rgba(213,194,255,.15);box-shadow:14px 0 38px rgba(43,28,77,.14)}
+.sidebar:after{content:"INVENTORY CONTROL / WORKSPACE";display:block;margin:1.1rem .8rem 0;padding-top:.9rem;border-top:1px solid rgba(255,255,255,.12);color:#b8a7d7;font-size:.58rem;font-weight:800;letter-spacing:.15em}
+.sidebar-brand{border-bottom-color:rgba(255,255,255,.1)}.brand-icon{background:linear-gradient(145deg,#a78bfa,#7c3aed)!important;border:1px solid rgba(216,202,255,.3);box-shadow:0 8px 22px rgba(133,89,226,.31);color:#fff!important}.brand-title{color:#faf7ff!important}.sidebar-brand small{color:#b9aecb!important}
+.sidebar-user{border-bottom-color:rgba(255,255,255,.1)}.user-avatar{background:linear-gradient(145deg,#c4b5fd,#8b5cf6)!important;border:1px solid rgba(222,211,255,.4);box-shadow:0 4px 15px rgba(142,99,224,.25);color:#24163d!important}.user-info strong{color:#faf7ff!important}.user-info small{color:#b9aecb!important}
+.nav-section-title{color:#a99bbd!important}.nav-link-custom{color:#d0c8dc!important}.nav-link-custom i{background:rgba(193,170,245,.1);color:#c4b0f5}.nav-link-custom:hover{border-color:rgba(195,170,251,.2);background:rgba(255,255,255,.06)!important;color:#fff!important}.nav-link-custom.active{border-color:rgba(196,167,255,.25);background:linear-gradient(100deg,rgba(167,139,250,.24),rgba(167,139,250,.055))!important;color:#fff!important;box-shadow:inset 3px 0 #b69bff,0 8px 18px rgba(0,0,0,.14)}.nav-link-custom.active i{background:#b69bff;color:#251a3b}
+.content-area.dashboard-content{padding-top:14px!important}.content-area h1,.content-area h2{color:#2b2340}.content-area .btn-primary{--bs-btn-bg:#7c3aed;--bs-btn-border-color:#7c3aed;--bs-btn-hover-bg:#6928cf;--bs-btn-hover-border-color:#6928cf;--bs-btn-active-bg:#5b21b6;--bs-btn-active-border-color:#5b21b6}.content-area .text-primary{color:#7c3aed!important}.content-area .bg-primary{background-color:#7c3aed!important}.stat-card-icon.bg-primary{background-color:rgba(124,58,237,.11)!important;color:#7c3aed!important}.content-area .btn-outline-primary{--bs-btn-color:#7436d8;--bs-btn-border-color:#a98ae7;--bs-btn-hover-bg:#7c3aed;--bs-btn-hover-border-color:#7c3aed}
+@media(max-width:576px){.content-area.dashboard-content{padding-top:10px!important}}

@@ -41,7 +41,7 @@ $currentPage = basename($_SERVER['PHP_SELF']);
     <!-- System CSS -->
     <link
         rel="stylesheet"
-        href="/inventory_system/assets/css/style.css"
+        href="/inventory_system/assets/css/style.css?v=20261210-1"
     >
 
 </head>
